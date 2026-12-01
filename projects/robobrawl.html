@@ -267,6 +267,27 @@
                 padding: 40px 18px;
             }
         }
+
+        .video-container {
+            width: 100%;
+            margin-top: 25px;
+            background: #000;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        
+        .video-container video {
+            display: block;
+            width: 100%;
+            max-height: 600px;
+        }
+        
+        .video-caption {
+            font-size: 13px;
+            text-align: center;
+            margin-top: 12px;
+        }
     </style>
 </head>
 
@@ -491,6 +512,32 @@
                 beginning in January 2027.
             </p>
         </div>
+    </section>
+    
+    <!-- ROBOT DEMONSTRATION -->
+    <section id="demonstration">
+        <h2>Robot Demonstration</h2>
+    
+        <p>
+            This test demonstrates Fender Blender's drive system,
+            radio control configuration, and vertical spinner weapon
+            operating together. The robot is driven around a test box
+            while the weapon is brought up to speed.
+        </p>
+    
+        <div class="video-container">
+            <video controls preload="metadata" playsinline>
+                <source
+                    src="../assets/robobrawl/robot-testing.mp4"
+                    type="video/mp4"
+                >
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+    
+        <p class="video-caption">
+            Fender Blender — Drive and weapon system testing.
+        </p>
     </section>
 
     <!-- CONTROLS -->
