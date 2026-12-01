@@ -288,6 +288,54 @@
             text-align: center;
             margin-top: 12px;
         }
+
+        .pcb-design-images {
+            margin-top: 30px;
+        }
+        
+        .pcb-image-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+            align-items: start;
+        }
+        
+        .pcb-image {
+            background: #161b22;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+        }
+        
+        .pcb-image img {
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+        
+        .pcb-layout {
+            max-width: 750px;
+            margin: 30px auto 0;
+        }
+        
+        .pcb-layout img {
+            max-height: 900px;
+            object-fit: contain;
+        }
+        
+        /* Stack images on smaller screens */
+        @media (max-width: 700px) {
+            .pcb-image-pair {
+                grid-template-columns: 1fr;
+            }
+        
+            .pcb-layout {
+                max-width: 100%;
+            }
+        }
     </style>
 </head>
 
@@ -464,42 +512,28 @@
 
         <h3>PCB Design Process</h3>
 
-        <div class="image-grid">
+        <div class="pcb-design-images">
 
-            <figure>
-                <img
-                    src="../assets/robobrawl/pdb-schematic.png"
-                    alt="KiCad power distribution board schematic"
-                >
-                <figcaption>
-                    Electrical schematic developed in KiCad,
-                    showing power distribution, receiver integration,
-                    and signal connections.
-                </figcaption>
-            </figure>
-
-            <figure>
-                <img
-                    src="../assets/robobrawl/pdb-layout.png"
-                    alt="KiCad PCB layout"
-                >
-                <figcaption>
-                    PCB layout showing component placement,
-                    connector arrangement, and board routing.
-                </figcaption>
-            </figure>
-
-            <figure>
-                <img
-                    src="../assets/robobrawl/pdb-3d-model.png"
-                    alt="Three-dimensional model of the custom PCB"
-                >
-                <figcaption>
-                    Three-dimensional PCB model used to visualize
-                    the physical component arrangement before fabrication.
-                </figcaption>
-            </figure>
-
+            <div class="pcb-image-pair">
+                <div class="pcb-image">
+                    <h3>Schematic</h3>
+                    <img src="../assets/robobrawl/pdb-schematic.png"
+                         alt="Power distribution board schematic">
+                </div>
+        
+                <div class="pcb-image">
+                    <h3>3D Model</h3>
+                    <img src="../assets/robobrawl/pdb-3d-model.png"
+                         alt="Power distribution board 3D model">
+                </div>
+            </div>
+        
+            <div class="pcb-image pcb-layout">
+                <h3>PCB Layout</h3>
+                <img src="../assets/robobrawl/pdb-layout.png"
+                     alt="Power distribution board PCB layout">
+            </div>
+        
         </div>
 
         <div class="highlight">
